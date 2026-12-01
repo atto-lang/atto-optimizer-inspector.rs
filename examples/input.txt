@@ -1,0 +1,3 @@
+render inline missed callsite budget exceeded
+render loop-unroll applied constant trip count
+load inline applied small function
