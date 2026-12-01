@@ -27,3 +27,7 @@ Run the tests with `cargo test --locked`.
 The tool reads normalized remarks. Compiler instrumentation, LLVM remark-file adapters and live profiling are future work.
 
 This project covers the scope proposed under `atto-explain.rs`.
+
+## Input limits
+
+Standard input is limited to 1 MiB.
