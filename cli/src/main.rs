@@ -75,7 +75,7 @@ mod tests {
     use super::*;
     #[test]
     fn example() {
-        assert_eq!(run(include_str!("../examples/input.txt"), &["render".to_owned()]).unwrap(), "inline missed: callsite budget exceeded\nloop-unroll applied: constant trip count\napplied=1 missed=1\n");
+        assert_eq!(run(include_str!("../../examples/input.txt"), &["render".to_owned()]).unwrap(), "inline missed: callsite budget exceeded\nloop-unroll applied: constant trip count\napplied=1 missed=1\n");
     }
     #[test]
     fn rejects_bad_input() {
